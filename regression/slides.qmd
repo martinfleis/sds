@@ -201,5 +201,5 @@ single model across space is too restrictive
 
 ::: {.r-fit-text .absolute top=15%}
 import statsmodels<br>
-import mgwr
+import spml
 :::
