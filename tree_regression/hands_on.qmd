@@ -658,17 +658,6 @@ then indicate the extent of autocorrelation.
 Remember, that `pyinterpolate` assumes data in a specific structure, so let's quickly
 prepare it. For details check the interpolation chapter.
 
-```{python}
-input_data = np.hstack(
-    [
-        executions_data.centroid.get_coordinates(),
-        residuals.abs().values.reshape(-1, 1), # <1>
-    ]
-)
-```
-
-
-
 Build the variogram, ideally covering the width of the whole country.
 
 ```{python}
