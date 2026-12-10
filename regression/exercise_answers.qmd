@@ -13,6 +13,7 @@ One solution. You may have yours. If the results agree, both are fine :).
 
 
 ```{python}
+import httpx
 import esda
 import geopandas as gpd
 import matplotlib.pyplot as plt
@@ -28,10 +29,10 @@ from spml import linear_model, search
 Go back to the [Does it correlate?](../autocorrelation/exercise.qmd) and load the dataset to your Jupyter Notebook. Do not filter for Glasgow this time, use the whole dataset.
 
 ```{python}
-simd = gpd.read_file("/Users/martinfleis/Downloads/SG_SIMD_2020.zip")
+simd = gpd.read_file(httpx.get("https://maps.gov.scot/ATOM/shapefiles/SG_SIMD_2020.zip").content)
 ```
 
-Let's try to understand the effect of a proportion of youths entering university (`"EduUniver"`), crime rate ("`CrimeRate`"), hospital stays related to alcohol use (`"HlthAlcSR"`), hospital stays related to drug use (`"HlthDrugSR"`) and mortality (`"HlthSMR")`.
+Let's try to understand the effect of a proportion of youths entering university (`"EduUniver"`), crime rate ("`CrimeRate`"), hospital stays related to alcohol use (`"HlthAlcSR"`), hospital stays related to drug use (`"HlthDrugSR"`) and mortality (`"HlthSMR"`).
 
 ```{python}
 independent_cols = [
