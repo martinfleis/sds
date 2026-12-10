@@ -49,7 +49,7 @@ format:
 
 
 ## A visual explanation
-#### By [R2D3](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) (Stephanie Yee and Tony Chu)
+#### By [MLU-EXPLAIN](https://mlu-explain.github.io/decision-tree/)
 
 ## Evaluation methods
 
